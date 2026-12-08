@@ -1,6 +1,6 @@
 Practical 13
-Kavisha Pandey | Roll No. 2610990084 | BE CSE, Semester 1 | Chitkara University
-Course: Introduction to Web Technologies (26CSE0106)
+Abhishek Yadav | Roll No. 2610990535 | BE CSE, Semester 1 | Chitkara University
+Course: Introduction to Web Technologies (26CSE0106)https://github.com/abhishek0535/IWT/edit/main/Practical%2013/Practical_13.txt
 
 AIM
 Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
